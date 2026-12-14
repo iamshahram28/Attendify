@@ -1,0 +1,17 @@
+# Real settings (passwords) - copy Includes/config.sample.php to Includes/config.php locally
+Includes/config.php
+
+# Backups and exports (they can contain real student data)
+*.bak
+*.sql.zip
+backup*/
+*_backup/
+database/backup*
+database/*.local.sql
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
